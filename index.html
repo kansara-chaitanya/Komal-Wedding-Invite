@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Komal &amp; Chaitanya — Wedding Invitation | February 12, 2027</title>
+  <meta name="description" content="With the heavenly blessings of Lord Shiva & Goddess Parvati, we joyfully invite you to celebrate the wedding union of Komal Mehta & Chaitanya Kansara on February 12, 2027." />
+
+  <!-- Google Fonts: Cinzel (700) & Plus Jakarta Sans (400, 500, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Persistent Vertical Dot Navigation -->
+  <nav class="dot-nav" aria-label="Section navigation">
+    <button class="dot-nav__item is-active" data-target="#stage-1" aria-label="Divine Opening Hero">
+      <span class="dot-nav__tooltip">Invocation</span>
+      <span class="dot-nav__dot"></span>
+    </button>
+    <button class="dot-nav__item" data-target="#stage-2" aria-label="The Divine Union">
+      <span class="dot-nav__tooltip">The Union</span>
+      <span class="dot-nav__dot"></span>
+    </button>
+    <button class="dot-nav__item" data-target="#stage-3" aria-label="Auspicious Celebration">
+      <span class="dot-nav__tooltip">Muhurat</span>
+      <span class="dot-nav__dot"></span>
+    </button>
+    <button class="dot-nav__item" data-target="#stage-4" aria-label="The Sacred Venue">
+      <span class="dot-nav__tooltip">Venue</span>
+      <span class="dot-nav__dot"></span>
+    </button>
+    <button class="dot-nav__item" data-target="#stage-5" aria-label="Interactive RSVP">
+      <span class="dot-nav__tooltip">RSVP</span>
+      <span class="dot-nav__dot"></span>
+    </button>
+  </nav>
+
+  <!-- Persistent Ambient Audio Toggle -->
+  <button id="audio-toggle" class="audio-toggle" aria-label="Toggle ambient music" aria-pressed="false" title="Play / Pause Ambient Flute">
+    <span class="soundwave" aria-hidden="true">
+      <span class="soundwave__bar"></span>
+      <span class="soundwave__bar"></span>
+      <span class="soundwave__bar"></span>
+      <span class="soundwave__bar"></span>
+    </span>
+    <span class="audio-toggle__label">Music</span>
+  </button>
+
+  <main id="smooth-wrapper">
+    <!-- =========================================================
+         STAGE 1: DIVINE OPENING HERO (100vh)
+    ========================================================== -->
+    <section id="stage-1" class="stage stage--hero">
+      <canvas id="dust-canvas" aria-hidden="true"></canvas>
+      <div class="hero-aura" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Glowing Golden Shiv-Parvati Mandala Artwork -->
+        <div class="mandala-wrap" id="hero-mandala">
+          <div class="mandala-halo" aria-hidden="true"></div>
+          <img src="shiv-parvati.png" alt="Lord Shiva and Goddess Parvati" class="mandala-img" />
+        </div>
+
+        <p class="hero-sanskrit" id="hero-sanskrit">|| ॐ नमः शिवाय ||</p>
+        <h1 class="hero-names" id="hero-names">Komal &amp; Chaitanya</h1>
+        <p class="hero-tagline" id="hero-tagline">Two Souls, One Eternal Journey &bull; February 12, 2027</p>
+      </div>
+
+      <!-- Animated Scroll Cue -->
+      <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue__text">SWIPE OR SCROLL TO REVEAL</span>
+        <span class="scroll-cue__line"></span>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 2: THE DIVINE UNION (Couple & Families)
+    ========================================================== -->
+    <section id="stage-2" class="stage stage--union">
+      <div class="container">
+        <header class="stage-header">
+          <span class="stage-eyebrow">Shubh Vivah</span>
+          <h2 class="stage-title">THE DIVINE UNION</h2>
+          <p class="stage-subtitle">
+            &ldquo;With the heavenly blessings of Lord Shiva &amp; Goddess Parvati, we joyfully invite you to celebrate the wedding union of...&rdquo;
+          </p>
+        </header>
+
+        <div class="union-grid">
+          <!-- Bride Card -->
+          <article class="glass-card union-card union-card--left">
+            <span class="union-card__role">The Bride</span>
+            <h3 class="union-card__name">Komal Mehta</h3>
+            <div class="gold-divider" aria-hidden="true"></div>
+            <p class="union-card__family">With warm blessings from the <strong>Mehta Family</strong></p>
+          </article>
+
+          <!-- Groom Card -->
+          <article class="glass-card union-card union-card--right">
+            <span class="union-card__role">The Groom</span>
+            <h3 class="union-card__name">Chaitanya Kansara</h3>
+            <div class="gold-divider" aria-hidden="true"></div>
+            <p class="union-card__family">With warm blessings from the <strong>Kansara Family</strong></p>
+          </article>
+        </div>
+
+        <!-- Live Countdown Timer -->
+        <div class="countdown-wrapper" aria-label="Countdown to Wedding">
+          <p class="countdown-label">Counting Down to February 12, 2027 &bull; 1:00 PM IST</p>
+          <div class="countdown-grid" id="countdown-timer">
+            <div class="countdown-box">
+              <span class="countdown-value" id="cd-days">000</span>
+              <span class="countdown-unit">Days</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-box">
+              <span class="countdown-value" id="cd-hours">00</span>
+              <span class="countdown-unit">Hours</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-box">
+              <span class="countdown-value" id="cd-minutes">00</span>
+              <span class="countdown-unit">Minutes</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-box">
+              <span class="countdown-value" id="cd-seconds">00</span>
+              <span class="countdown-unit">Seconds</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 3: WEDDING CELEBRATION & MUHURAT
+    ========================================================== -->
+    <section id="stage-3" class="stage stage--muhurat">
+      <div class="container">
+        <header class="stage-header">
+          <span class="stage-eyebrow">Wedding Schedule</span>
+          <h2 class="stage-title">AUSPICIOUS CELEBRATION</h2>
+          <p class="stage-subtitle">&ldquo;Sacred Vows &amp; Blessings&rdquo;</p>
+        </header>
+
+        <div class="timeline" id="muhurat-timeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__progress" id="timeline-progress"></div>
+          </div>
+
+          <!-- Event 1 -->
+          <article class="timeline-item glass-card">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__time">Friday, February 12, 2027 &bull; 1:00 PM Onwards</span>
+            </div>
+            <h3 class="timeline-item__title">Guest Welcome &amp; Sacred Rituals</h3>
+            <p class="timeline-item__venue">Kunteshwar Mahadev Temple, Kunta (Nani Daman)</p>
+            <p class="timeline-item__desc">
+              Gathering of family and friends for traditional blessings, Vedic wedding rituals, and celebrations.
+            </p>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="timeline-item glass-card">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__time">Afternoon Onwards</span>
+            </div>
+            <h3 class="timeline-item__title">Shubh Vivah &amp; Ashirwad</h3>
+            <p class="timeline-item__venue">Kunteshwar Mahadev Temple Hall &amp; Grounds</p>
+            <p class="timeline-item__desc">
+              Sacred marriage ceremony in the divine presence of Lord Shiva, followed by celebratory feast and blessings.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 4: THE DESTINATION & ROUTE
+    ========================================================== -->
+    <section id="stage-4" class="stage stage--venue">
+      <div class="container">
+        <header class="stage-header">
+          <span class="stage-eyebrow">Destination &amp; Route</span>
+          <h2 class="stage-title">THE SACRED VENUE</h2>
+        </header>
+
+        <article class="glass-card venue-card">
+          <div class="venue-card__icon" aria-hidden="true">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+          </div>
+
+          <h3 class="venue-card__name">Kunteshwar Mahadev Temple (Kunta Mahadev Mandir)</h3>
+          <p class="venue-card__address">
+            Kunta, Vapi - Daman Main Road, Near Nani Daman, Dunetha, Daman - 396210
+          </p>
+
+          <div class="venue-card__contacts">
+            <span class="venue-card__contacts-label">RSVP &amp; Contact Numbers:</span>
+            <div class="venue-card__phones">
+              <a href="tel:9228310297" class="phone-link">9228310297</a>
+              <span class="phone-sep" aria-hidden="true">/</span>
+              <a href="tel:7623890962" class="phone-link">7623890962</a>
+            </div>
+          </div>
+
+          <div class="venue-card__actions">
+            <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn btn--gold-outline">
+              Open in Google Maps
+            </a>
+            <button type="button" id="save-calendar-btn" class="btn btn--gold-solid">
+              Save to Calendar (.ics)
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STAGE 5: INTERACTIVE RSVP & BLESSING WALL
+    ========================================================== -->
+    <section id="stage-5" class="stage stage--rsvp">
+      <div class="container">
+        <header class="stage-header">
+          <span class="stage-eyebrow">Kindly Respond</span>
+          <h2 class="stage-title">RSVP &amp; BLESSINGS</h2>
+          <p class="stage-subtitle">Your presence and blessings mean the world to us.</p>
+        </header>
+
+        <form id="rsvp-form" class="glass-card rsvp-form" novalidate>
+          <div class="form-group">
+            <label for="guest-name" class="form-label">Full Name</label>
+            <input type="text" id="guest-name" name="guestName" class="form-input" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="attending-status" class="form-label">Attending Status</label>
+              <select id="attending-status" name="attendingStatus" class="form-input form-select" required>
+                <option value="Joyfully Accepts">Joyfully Accepts</option>
+                <option value="Regretfully Declines">Regretfully Declines</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="guest-count" class="form-label">Number of Guests</label>
+              <select id="guest-count" name="guestCount" class="form-input form-select" required>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guest-blessing" class="form-label">Personal Blessing / Message for Komal &amp; Chaitanya</label>
+            <textarea id="guest-blessing" name="guestBlessing" class="form-input form-textarea" rows="3" placeholder="Share your warm wishes and blessings..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--gold-solid btn--full">Send RSVP &amp; Blessings</button>
+        </form>
+
+        <footer class="site-footer">
+          <p>With Love &amp; Gratitude &bull; Komal &amp; Chaitanya &bull; February 12, 2027</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       CELEBRATORY GOLDEN CONFIRMATION MODAL
+  ========================================================== -->
+  <div id="rsvp-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__card glass-card">
+      <button type="button" id="modal-close" class="modal__close" aria-label="Close modal">&times;</button>
+      <div class="modal__emblem" aria-hidden="true">&#10022;</div>
+      <h3 id="modal-title" class="modal__title">Har Har Mahadev!</h3>
+      <p id="modal-message" class="modal__message">
+        Thank you for your warm response. Confirm your RSVP directly via WhatsApp below.
+      </p>
+      <a id="whatsapp-confirm-link" href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn btn--gold-solid btn--full">
+        Confirm via WhatsApp
+      </a>
+      <p class="modal__alt-contact">
+        Alternate Contact: <a href="tel:7623890962" class="phone-link">7623890962</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
